@@ -1,0 +1,5 @@
+python-dotenv>=1.0.1
+openai>=1.68.2
+pypdf>=5.4.0
+gradio>=5.22.0
+pydantic>=2.7.0
